@@ -1,0 +1,16 @@
+[
+{
+  "directory": "/home/yiming/Code/LearnCpp/Contact",
+  "arguments": ["/usr/bin/g++", "-c", "-m64", "-fvisibility=hidden", "-fvisibility-inlines-hidden", "-O3", "-std=c++20", "-Iinclude", "-w", "-flto", "-pipe", "-s", "-DNDEBUG", "-o", "build/.objs/Contact/linux/x86_64/release/src/App.cpp.o", "src/App.cpp"],
+  "file": "src/App.cpp"
+},
+{
+  "directory": "/home/yiming/Code/LearnCpp/Contact",
+  "arguments": ["/usr/bin/g++", "-c", "-m64", "-fvisibility=hidden", "-fvisibility-inlines-hidden", "-O3", "-std=c++20", "-Iinclude", "-w", "-flto", "-pipe", "-s", "-DNDEBUG", "-o", "build/.objs/Contact/linux/x86_64/release/src/ContactList.cpp.o", "src/ContactList.cpp"],
+  "file": "src/ContactList.cpp"
+},
+{
+  "directory": "/home/yiming/Code/LearnCpp/Contact",
+  "arguments": ["/usr/bin/g++", "-c", "-m64", "-fvisibility=hidden", "-fvisibility-inlines-hidden", "-O3", "-std=c++20", "-Iinclude", "-w", "-flto", "-pipe", "-s", "-DNDEBUG", "-o", "build/.objs/Contact/linux/x86_64/release/src/Main.cpp.o", "src/Main.cpp"],
+  "file": "src/Main.cpp"
+}]
